@@ -23,21 +23,27 @@ const services = [
 const projects = [
   {
     name: "RDV",
+    type: "Application mobile",
     description:
       "Application mobile Flutter avec un backend développé avec NestJS.",
     technologies: "Flutter · NestJS",
   },
   {
-    name: "ZandoMarket",
-    description: "Application mobile Flutter connectée à une API REST.",
-    technologies: "Flutter · API REST",
-    url: "https://zandomarket-flax.vercel.app/",
+    name: "Woubou",
+    type: "ERP",
+    description:
+      "Woubou ERP aide les entreprises à centraliser leurs opérations et leurs données, notamment pour les finances, les stocks, le CRM et les ordres de fabrication.",
+    url: "https://woubou.com/",
+    linkLabel: "Voir Woubou",
   },
   {
-    name: "Kelasi",
-    description: "Application web.",
-    technologies: "",
-    url: "https://kelasi.vercel.app/",
+    name: "RCOM",
+    type: "Plateforme web B2B",
+    description:
+      "Démonstration d’une plateforme B2B pour les besoins d’équipement, d’infrastructure et d’aménagement des organisations.",
+    technologies: "Next.js · TypeScript · Tailwind CSS",
+    url: "https://rcom-five.vercel.app/",
+    linkLabel: "Voir la démonstration",
   },
 ];
 
@@ -166,13 +172,14 @@ export default function DeveloppeurWebKinshasa() {
               {projects.map((project) => (
                 <article className="local_card" key={project.name}>
                   <h3>{project.name}</h3>
+                  <p className="local_project_type">{project.type}</p>
                   <p>{project.description}</p>
                   {project.technologies && (
                     <p className="local_technology">{project.technologies}</p>
                   )}
                   {project.url && (
                     <a href={project.url} target="_blank" rel="noreferrer">
-                      Consulter {project.name}
+                      {project.linkLabel}
                     </a>
                   )}
                 </article>

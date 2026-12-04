@@ -1,5 +1,6 @@
 import { RiCodeSLine } from "react-icons/ri";
 import { IoOpenOutline } from "react-icons/io5";
+import { BiMobileAlt } from "react-icons/bi";
 import ProjectPreview from "./projectPreview";
 
 interface Achievement {
@@ -17,6 +18,8 @@ interface Achievement {
 }
 
 export default function AchievementCard({ achievement }: Achievement) {
+  const isMobileApp = achievement.type === "Application mobile";
+
   return (
     <article className="achievement_project_card">
       <ProjectPreview
@@ -34,10 +37,17 @@ export default function AchievementCard({ achievement }: Achievement) {
       <div className="achievement_project_links">
         {achievement.link.length > 1 && achievement.link !== "https://github.com/" ? (
           <a href={achievement.link} target="_blank" rel="noreferrer">
-            <IoOpenOutline aria-hidden="true" /> Site web
+            <IoOpenOutline aria-hidden="true" /> {isMobileApp ? "Voir le projet" : "Site web"}
           </a>
         ) : (
-          <span><IoOpenOutline aria-hidden="true" /> Site indisponible</span>
+          <span>
+            {isMobileApp ? (
+              <BiMobileAlt aria-hidden="true" />
+            ) : (
+              <IoOpenOutline aria-hidden="true" />
+            )}
+            {isMobileApp ? "Application mobile" : "Site indisponible"}
+          </span>
         )}
         {achievement.sourceCode.length > 1 && achievement.sourceCode !== "https://github.com/" && (
           <a href={achievement.sourceCode} target="_blank" rel="noreferrer">

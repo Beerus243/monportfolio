@@ -8,7 +8,7 @@ interface ProjectPreviewProps {
 
 const previewTypes: Record<string, string> = {
   Kelasi: "education",
-  Rdv: "rdv",
+  RDV: "rdv",
   Rexal: "rexal",
   ZandoMarket: "market_mobile",
   "Fabrice Malanga": "portfolio",
@@ -87,13 +87,58 @@ function TravelPreview() {
 }
 
 function CorporatePreview() {
-  return <BrowserFrame address="rcom-five.vercel.app">
-    <div className="preview_site preview_rcom">
-      <div className="preview_site_nav"><b>R<span>·</span>COM</b><span>Catalogue</span><span>Solutions</span><span>À propos</span><button>Demander un devis　↗</button></div>
-      <div className="preview_rcom_body"><div><small>ÉQUIPEMENTS &amp; SOLUTIONS PROFESSIONNELS</small><strong>Les bons équipements.<br /><em>Les bons projets.</em></strong><span>Des solutions concrètes pour les équipes, les sites et les opérations.</span><button>Découvrir RCOM　↗</button></div><div className="preview_rcom_art"><div className="preview_rcom_art_top"><span>INFRASTRUCTURE</span><b>01 — 06</b></div><div className="preview_rcom_art_blocks"><i /><i /><i /><i /><i /><i /></div><div className="preview_rcom_art_base"><span>CONNECTER</span><span>ÉQUIPER</span><span>PROTÉGER</span></div></div></div>
-      <div className="preview_rcom_footer"><span>IT &amp; RÉSEAUX</span><span>SÉCURITÉ</span><span>ÉNERGIE</span><span>AMÉNAGEMENT</span></div>
+  return (
+    <div className="rcom_preview">
+      <div className="rcom_preview_topbar">
+        <span>Informatique · Réseaux · Sûreté · Énergie · Confort · Aménagement</span>
+        <span>Contacter RCOM ↗</span>
+      </div>
+      <div className="rcom_preview_header">
+        <div className="rcom_preview_brand">
+          <span className="rcom_preview_brand_mark">R·</span>
+          <span className="rcom_preview_brand_name">
+            <b>RCOM</b>
+            <small>Solutions professionnelles</small>
+          </span>
+        </div>
+        <div className="rcom_preview_header_actions" aria-hidden="true">
+          <span>▢</span>
+          <i>0</i>
+          <b>☰</b>
+        </div>
+      </div>
+      <div className="rcom_preview_hero">
+        <Image
+          src="/rcom-hero.webp"
+          alt=""
+          fill
+          sizes="(max-width: 760px) 100vw, 33vw"
+        />
+        <div className="rcom_preview_shade" />
+        <div className="rcom_preview_copy">
+          <small><i /> Partenaire de vos opérations</small>
+          <strong>
+            Les bons équipements.
+            <br />
+            <em>Les bons projets.</em>
+          </strong>
+          <p>
+            RCOM accompagne les organisations dans leurs projets d’équipement,
+            d’infrastructure et d’aménagement, avec une approche claire du besoin
+            au déploiement.
+          </p>
+          <div className="rcom_preview_actions">
+            <span>Découvrir nos solutions ↗</span>
+            <span>Explorer le catalogue</span>
+          </div>
+        </div>
+        <div className="rcom_preview_caption">
+          <b>01 — 06</b>
+          <span>Technologies au service du terrain</span>
+        </div>
+      </div>
     </div>
-  </BrowserFrame>;
+  );
 }
 
 const previews: Record<string, () => JSX.Element> = {

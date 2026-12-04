@@ -1,7 +1,7 @@
 [
 	{
 		"name": "Woubou",
-		"description": "ERP pour centraliser les opérations de l’entreprise et simplifier la gestion des processus métier.",
+		"description": "Woubou ERP aide les entreprises à centraliser leurs opérations et leurs données, notamment pour les finances, les stocks, le CRM et les ordres de fabrication.",
 		"type": "ERP",
 		"technologie": "",
 		"link": "https://woubou.com/",
@@ -12,7 +12,7 @@
 	},
 	{
 		"name": "RCOM",
-		"description": "Plateforme B2B de démonstration pour découvrir des équipements et solutions professionnels en informatique, réseaux, sécurité, énergie, climatisation et mobilier.",
+		"description": "Démonstration d’une plateforme B2B pour les besoins d’équipement, d’infrastructure et d’aménagement des organisations.",
 		"type": "Plateforme web B2B",
 		"technologie": "Next.js, TypeScript, Tailwind CSS",
 		"link": "https://rcom-five.vercel.app/",
@@ -54,12 +54,12 @@
 		"previewImage": "/portfolio-home.webp"
 	},
 	{
-		"name": "Rdv",
+		"name": "RDV",
 		"description": "Application mobile développée avec Flutter et accompagnée d’un backend NestJS.",
 		"type": "Application mobile",
 		"technologie": "Flutter, NestJS",
-		"link": "https://github.com/",
-		"sourceCode": "https://github.com/",
+		"link": "",
+		"sourceCode": "",
 		"frame": "Appli de Rencontre",
 		"status": "En développement"
 	},
