@@ -3,6 +3,7 @@ import { BsWhatsapp, BsEnvelope, BsX, BsList } from "react-icons/bs";
 
 const navigation = [
   { href: "#about", label: "À propos" },
+  { href: "/developpeur-web-kinshasa", label: "Développeur à Kinshasa" },
   { href: "#achievements", label: "Projets" },
   { href: "#career", label: "Parcours" },
   { href: "#skills", label: "Compétences" },

@@ -42,7 +42,7 @@ function EducationPreview() {
 
 function DatingPreview() {
   return <div className="rdv_mobile_preview">
-    <div className="rdv_mobile_story"><small>APPLICATION MOBILE</small><strong>De belles<br />rencontres,<br /><em>à portée de main.</em></strong><span>Flutter · Firebase</span></div>
+    <div className="rdv_mobile_story"><small>APPLICATION MOBILE</small><strong>De belles<br />rencontres,<br /><em>à portée de main.</em></strong><span>Flutter · NestJS</span></div>
     <div className="rdv_phone"><div className="rdv_phone_screen"><div className="rdv_status_bar"><span>9:41</span><span>●●●　▰</span></div><div className="rdv_app_header"><b>rdv<span>♥</span></b><i>⌕　♡</i></div><div className="rdv_app_prompt"><small>PRÈS DE VOUS</small><b>Quelqu’un vous attend.</b></div><div className="rdv_app_person"><div className="rdv_app_avatar"><span>A</span></div><div className="rdv_app_person_meta"><b>Amara, 24</b><small>Kinshasa · En ligne</small></div><span className="rdv_app_verified">✓</span></div><div className="rdv_app_actions"><i>×</i><i>♡</i><i>✦</i></div><div className="rdv_app_tabbar"><span>⌂</span><span>♡</span><span>✉</span><span>◉</span></div></div></div>
     <span className="rdv_mobile_spark">✦</span>
   </div>;

@@ -55,9 +55,9 @@
 	},
 	{
 		"name": "Rdv",
-		"description": "Application de rencontre moderne, pensée pour faciliter les connexions et les échanges entre utilisateurs dans un environnement sécurisé.",
+		"description": "Application mobile développée avec Flutter et accompagnée d’un backend NestJS.",
 		"type": "Application mobile",
-		"technologie": "Flutter, Firebase",
+		"technologie": "Flutter, NestJS",
 		"link": "https://github.com/",
 		"sourceCode": "https://github.com/",
 		"frame": "Appli de Rencontre",
@@ -65,11 +65,11 @@
 	},
 	{
 		"name": "ZandoMarket",
-		"description": "Marketplace en ligne pour l’achat et la vente de produits variés, conçu pour offrir une expérience utilisateur fluide et sécurisée.",
+		"description": "Application mobile Flutter connectée à une API REST.",
 		"type": "Application mobile",
-		"technologie": "Next.js",
+		"technologie": "Flutter, API REST",
 		"link": "https://zandomarket-flax.vercel.app/",
-		"sourceCode": "https://github.com/Beerus243/",
+		"sourceCode": "",
 		"frame": "Personnel",
 		"status": "En développement"
 	},

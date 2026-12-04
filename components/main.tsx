@@ -8,10 +8,10 @@ export default function Main() {
       <div className="hero_copy">
         <div className="availability"><span /> Disponible pour de nouvelles opportunités</div>
         <p className="hero_eyebrow">Développeur web & mobile · Kinshasa, RDC</p>
-        <h1 id="hero-title">Je transforme<br />vos idées en <span>produits utiles.</span></h1>
+        <h1 id="hero-title">Fabrice Malanga,<br /><span>développeur à Kinshasa.</span></h1>
         <p className="hero_intro">
-          Bonjour, moi c’est Fabrice. Je conçois et développe des expériences numériques claires,
-          performantes et pensées pour les personnes qui les utilisent.
+          Développeur web et mobile indépendant, je transforme vos idées en produits numériques
+          utiles, avec une attention portée à la clarté, à la performance et aux personnes qui les utilisent.
         </p>
         <div className="hero_actions">
           <a className="button_primary" href="#achievements">Découvrir mes projets <BsArrowUpRight aria-hidden="true" /></a>

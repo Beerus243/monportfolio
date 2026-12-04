@@ -8,22 +8,42 @@ import Footer from "../components/footer";
 import { BiArrowToTop } from "react-icons/bi";
 import ScrollToTop from "react-scroll-up";
 import SkillsSection from "../components/SkillsSection";
+import { homeStructuredData, siteUrl } from "../lib/seo";
 
 export default function Home() {
   return (
     <>
       <Head>
-        <title>Fabrice Malanga — Développeur web & mobile</title>
+        <title>Fabrice Malanga — Développeur web & mobile à Kinshasa</title>
         <meta
           name="description"
-          content="Fabrice Malanga, développeur web et mobile à Kinshasa, conçoit des expériences numériques claires et performantes, du concept à la mise en ligne."
+          content="Fabrice Malanga, développeur web et mobile indépendant à Kinshasa, RDC. Création de sites web, applications web et mobiles avec Next.js, Flutter et NestJS."
         />
-        <meta name="title" content="Portefolio developpeur fullstack" />
+        <link rel="canonical" href={siteUrl} />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="fr_CD" />
+        <meta property="og:site_name" content="Fabrice Malanga — Lamarcreative" />
+        <meta property="og:title" content="Fabrice Malanga — Développeur web & mobile à Kinshasa" />
+        <meta
+          property="og:description"
+          content="Développeur indépendant basé à Kinshasa : sites web, applications web et mobiles."
+        />
+        <meta property="og:url" content={siteUrl} />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content="Fabrice Malanga — Développeur web & mobile à Kinshasa" />
+        <meta
+          name="twitter:description"
+          content="Développeur indépendant basé à Kinshasa : sites web, applications web et mobiles."
+        />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+        <link rel="icon" href="/favicons.ico" type="image/x-icon" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(homeStructuredData) }}
+        />
       </Head>
+      <Navbar />
       <main>
-        <Navbar />
         <Main />
         <About />
         <ScrollToTop showUnder={160}>
@@ -35,8 +55,8 @@ export default function Home() {
         <Achievement />
         <Career />
         <SkillsSection />
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

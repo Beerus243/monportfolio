@@ -698,3 +698,264 @@ footer > div:last-child { font-size: 12px; color: #a8b9bd; }
     opacity: 1;
   }
 }
+
+.local_nav {
+  width: min(1160px, calc(100% - 64px));
+  height: 76px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.local_nav_links {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 3vw, 42px);
+}
+
+.local_nav_links a {
+  color: #455b68;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.local_nav_links a:hover,
+.local_project_grid a:hover {
+  color: var(--accent);
+}
+
+.local_main {
+  min-height: 70vh;
+}
+
+.local_page {
+  width: min(1160px, calc(100% - 64px));
+  margin: 0 auto;
+  padding: 56px 0 96px;
+}
+
+.local_hero {
+  padding: clamp(30px, 6vw, 72px);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: linear-gradient(135deg, #fff 0%, #f0f2ef 100%);
+}
+
+.local_eyebrow {
+  margin: 0 0 16px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.local_hero h1 {
+  max-width: 860px;
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(38px, 6vw, 68px);
+  font-weight: 800;
+  letter-spacing: -.055em;
+  line-height: 1.06;
+}
+
+.local_intro {
+  max-width: 720px;
+  margin: 24px 0 0;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.local_actions {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.local_section {
+  padding: 76px 0 0;
+  scroll-margin-top: 92px;
+}
+
+.local_section h2,
+.local_contact h2 {
+  margin: 0 0 18px;
+  color: var(--ink);
+  font-size: clamp(28px, 4vw, 40px);
+  letter-spacing: -.04em;
+  line-height: 1.15;
+}
+
+.local_section > p,
+.local_section_intro,
+.local_faq_list p,
+.local_contact p {
+  max-width: 800px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.local_section_intro {
+  margin: 0 0 24px;
+}
+
+.local_service_grid,
+.local_project_grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.local_card {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: white;
+}
+
+.local_card h3,
+.local_faq_list h3 {
+  margin: 0 0 10px;
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.local_card p,
+.local_faq_list p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.local_card .local_technology {
+  margin-top: 14px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.local_project_grid a {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.local_faq_list {
+  display: grid;
+  gap: 22px;
+}
+
+.local_faq_list article {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.local_contact {
+  margin-top: 76px;
+  padding: clamp(28px, 5vw, 52px);
+  border-radius: 24px;
+  color: white;
+  background: var(--ink);
+}
+
+.local_contact h2,
+.local_contact p {
+  color: white;
+}
+
+.local_contact .button_primary {
+  margin-top: 12px;
+  color: var(--ink) !important;
+  background: white;
+}
+
+.local_contact .button_primary:hover {
+  background: #e8eeed;
+}
+
+.local_contact .local_email {
+  margin-bottom: 0;
+  font-size: 13px;
+}
+
+.local_footer {
+  min-height: 110px;
+  padding: 26px max(32px, calc((100% - 1160px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: #dce5e6;
+  background: var(--ink);
+}
+
+.local_footer p {
+  margin: 0;
+}
+
+.local_footer a {
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .local_nav {
+    width: calc(100% - 36px);
+    height: 68px;
+    gap: 12px;
+  }
+
+  .local_nav_links {
+    gap: 14px;
+  }
+
+  .local_nav_links a {
+    font-size: 12px;
+  }
+
+  .local_nav > .nav_contact {
+    padding: 10px 13px;
+    font-size: 12px;
+  }
+
+  .local_page {
+    width: calc(100% - 40px);
+    padding: 32px 0 64px;
+  }
+
+  .local_hero {
+    padding: 28px 22px;
+    border-radius: 20px;
+  }
+
+  .local_intro {
+    font-size: 15px;
+  }
+
+  .local_section {
+    padding-top: 56px;
+    scroll-margin-top: 76px;
+  }
+
+  .local_service_grid,
+  .local_project_grid {
+    grid-template-columns: 1fr;
+  }
+
+  .local_footer {
+    padding: 26px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
